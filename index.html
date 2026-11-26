@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can AI Make Cloud Computing Cheaper and Greener?</title>
+<style>
+  :root { --ink:#17251f; --muted:#56675f; --green:#1f6b4a; --pale:#eaf4ee; --line:#d5e2da; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:#fff; color:var(--ink); font:18px/1.7 Georgia,"Times New Roman",serif; }
+  header { background:var(--pale); border-bottom:4px solid var(--green); padding:48px 20px 36px; }
+  .wrap { max-width:720px; margin:0 auto; }
+  main, footer { padding:0 20px; }
+  .kicker, .byline, nav, figcaption, h1, h2, h3 { font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
+  .kicker { color:var(--green); font-weight:700; font-size:14px; margin:0 0 8px; }
+  h1 { font-size:clamp(30px,6vw,46px); line-height:1.15; margin:0 0 16px; }
+  .byline { color:var(--muted); font-size:15px; margin:0; }
+  h2 { font-size:25px; line-height:1.3; margin:48px 0 12px; color:var(--green); }
+  h3 { font-size:19px; margin:28px 0 4px; }
+  a { color:var(--green); overflow-wrap:anywhere; }
+  nav { border:1px solid var(--line); border-radius:8px; padding:16px 20px; margin:32px 0; font-size:15px; }
+  nav ol { margin:8px 0 0; padding-left:20px; }
+  .question { border-left:4px solid var(--green); padding:4px 0 4px 18px; font-size:22px; font-style:italic; }
+  figure { margin:32px 0; }
+  figure svg { width:100%; height:auto; display:block; border:1px solid var(--line); border-radius:8px; }
+  figure.narrow { max-width:480px; margin-left:auto; margin-right:auto; }
+  figcaption { color:var(--muted); font-size:14px; line-height:1.5; margin-top:8px; }
+  svg text { font-family:system-ui,-apple-system,"Segoe UI",sans-serif; fill:#17251f; }
+  .refs { font-size:15px; padding-left:0; list-style:none; }
+  .refs li { margin-bottom:12px; }
+  footer { border-top:1px solid var(--line); margin-top:40px; padding-top:20px; padding-bottom:40px; font-size:15px; }
+</style>
+</head>
+<body id="top">
+<header>
+  <div class="wrap">
+    <p class="kicker">Explainer | AI and Cloud Computing</p>
+    <h1>Can AI Make Cloud Computing Cheaper and Greener?</h1>
+    <p class="byline">By Prajakta Jivanrao Ketkar</p>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+<p>Have you ever wondered what happens behind the scenes when you use an AI tool, upload a file, or ask ChatGPT a question? These applications need powerful computers, storage, and other resources to process information and provide results. Most of this work happens through cloud computing, which allows companies to access computing resources whenever they need them.</p>
+<figure class="narrow">
+  <svg viewBox="0 0 400 368" role="img" aria-label="Flow from a user request to an AI app, to cloud resources, to cost and energy use."><rect width="400" height="368" fill="#fff"/><rect x="50" y="16" width="300" height="60" rx="8" fill="#eaf4ee" stroke="#1f6b4a" stroke-width="2"/><text x="200" y="42" font-size="17" text-anchor="middle" font-weight="700">You ask a question</text><text x="200" y="63" font-size="14" text-anchor="middle">or upload a file</text><path d="M200 79V100M193 93L200 101L207 93" stroke="#1f6b4a" stroke-width="2" fill="none"/><rect x="50" y="104" width="300" height="60" rx="8" fill="#eaf4ee" stroke="#1f6b4a" stroke-width="2"/><text x="200" y="130" font-size="17" text-anchor="middle" font-weight="700">An AI application</text><text x="200" y="151" font-size="14" text-anchor="middle">receives the request</text><path d="M200 167V188M193 181L200 189L207 181" stroke="#1f6b4a" stroke-width="2" fill="none"/><rect x="50" y="192" width="300" height="60" rx="8" fill="#eaf4ee" stroke="#1f6b4a" stroke-width="2"/><text x="200" y="218" font-size="17" text-anchor="middle" font-weight="700">Cloud resources</text><text x="200" y="239" font-size="14" text-anchor="middle">process it</text><path d="M200 255V276M193 269L200 277L207 269" stroke="#1f6b4a" stroke-width="2" fill="none"/><rect x="50" y="280" width="300" height="60" rx="8" fill="#eaf4ee" stroke="#1f6b4a" stroke-width="2"/><text x="200" y="306" font-size="17" text-anchor="middle" font-weight="700">Costs and energy use</text><text x="200" y="327" font-size="14" text-anchor="middle">grow with the work done</text></svg>
+  <figcaption>Figure 1. What can happen behind an AI request.</figcaption>
+</figure>
+
+<p>Cloud computing makes it easier for organizations to run AI applications without maintaining all the physical infrastructure themselves. However, there is another side to this convenience. Running AI workloads requires significant computing power, which can increase cloud costs and energy consumption. When companies allocate more resources than their applications actually need, they may end up paying for unused computing capacity and consuming unnecessary energy.</p>
+<p>This raises an important question:</p>
+<p class="question">Can artificial intelligence help us manage the resources that artificial intelligence itself consumes?</p>
+<p>Below, we’ll look at why AI can waste cloud resources, how machine learning might help, and how to tell whether a fix actually works.</p>
+
+<nav aria-label="Contents">
+  <strong>In this article</strong>
+  <ol>
+    <li><a href="#s1">The Hidden Cost of Running AI</a></li>
+    <li><a href="#s2">What Happens When Cloud Resources Are Wasted?</a></li>
+    <li><a href="#s3">Can Machine Learning Solve This Problem?</a></li>
+    <li><a href="#s4">The Energy Problem</a></li>
+    <li><a href="#s5">The Trade-Off</a></li>
+    <li><a href="#s6">What Does Existing Research Tell Us?</a></li>
+    <li><a href="#s7">Cost, Energy, and Performance Together</a></li>
+    <li><a href="#s8">Is Cheaper Cloud Computing Also Greener?</a></li>
+  </ol>
+</nav>
+
+<h2 id="s1">1. The Hidden Cost of Running AI</h2>
+<p>Imagine a company running an AI application that needs powerful cloud servers to process large amounts of data. During busy periods, the application may require additional computing resources. However, when activity decreases, those same resources may remain allocated even though they are no longer needed.</p>
+<p>This is called <strong>over-provisioning</strong>, and it can lead to unnecessary cloud expenses and resource usage.</p>
+<p>Cloud platforms such as Amazon Web Services (AWS) allow organizations to increase or decrease resources depending on their requirements. However, deciding exactly how many resources an application needs is not always easy.</p>
+<p>Molly Taft, in her 2025 WIRED article, explains that measuring the energy consumption of AI systems is difficult because companies do not always share complete information about their electricity usage <a href="#r1">[1]</a>.</p>
+<p>This creates an interesting problem. Organizations may know how much they spend on cloud services, but understanding the actual energy impact of their AI workloads can be much more difficult.</p>
+
+<h2 id="s2">2. What Happens When Cloud Resources Are Wasted?</h2>
+<p>Think about two companies running similar AI applications.</p>
+<h3>Company A: The Over-Provisioner</h3>
+<p>Company A allocates more computing resources than its application needs. Even when application activity decreases, the additional resources remain available. The application performs well, but the company pays for resources it does not fully use.</p>
+<h3>Company B: The Resource Optimizer</h3>
+<p>Company B regularly monitors its cloud usage and adjusts resources according to application requirements. When demand decreases, it reduces unnecessary allocation. When demand increases, it provides additional resources.</p>
+<p>Both companies can run their applications successfully, but Company B has more opportunities to reduce unnecessary resource usage.</p>
+
+<figure>
+  <svg viewBox="0 0 640 300" role="img" aria-label="Two charts. Company A keeps a flat, high resource allocation far above changing demand. Company B adjusts allocation in steps that stay just above demand.">
+    <rect width="640" height="300" fill="#fff"/>
+    <text x="30" y="32" font-size="17" font-weight="700">Company A</text>
+    <text x="350" y="32" font-size="17" font-weight="700">Company B</text>
+    <path d="M30 70H290V210C260 215 245 130 205 125C165 120 150 230 115 215C80 200 60 160 30 185Z" fill="#f6dfc4"/>
+    <path d="M350 169H385V174H420V199H455V162H480V125H505V117H550V132H575V170H595V197H610V210C580 215 565 130 525 125C485 120 470 230 435 215C400 200 380 160 350 185Z" fill="#f6dfc4"/>
+    <g fill="none" stroke-width="3">
+      <path d="M30 185C60 160 80 200 115 215S165 120 205 125S260 215 290 210" stroke="#17251f"/>
+      <path d="M350 185C380 160 400 200 435 215S485 120 525 125S580 215 610 210" stroke="#17251f"/>
+      <path d="M30 70H290" stroke="#1f6b4a"/>
+      <path d="M350 169H385V174H420V199H455V162H480V125H505V117H550V132H575V170H595V197H610" stroke="#1f6b4a"/>
+      <path d="M30 230H290M350 230H610" stroke="#9aaba2" stroke-width="1"/>
+    </g>
+    <text x="30" y="248" font-size="12">Time</text>
+    <text x="350" y="248" font-size="12">Time</text>
+    <path d="M30 276H60" stroke="#1f6b4a" stroke-width="3"/><text x="68" y="281" font-size="13">Allocated resources</text>
+    <path d="M230 276H260" stroke="#17251f" stroke-width="3"/><text x="268" y="281" font-size="13">Actual demand</text>
+    <rect x="410" y="268" width="26" height="16" fill="#f6dfc4"/><text x="444" y="281" font-size="13">Unused capacity</text>
+  </svg>
+  <figcaption>Figure 2. Fixed allocation compared with adjusted allocation. Conceptual illustration, not measured data.</figcaption>
+</figure>
+
+<p>This illustrates why cloud resource optimization is important. The goal is not simply to use fewer resources. It is to allocate the right amount of resources at the right time.</p>
+
+<h2 id="s3">3. Can Machine Learning Solve This Problem?</h2>
+<p>Machine learning is already being explored as a way to make cloud resource management more intelligent.</p>
+<p>Traditional resource allocation often depends on predefined rules or manual decisions. However, application workloads can change frequently, making fixed allocation strategies inefficient.</p>
+<p>Varun et al. examine machine-learning-based approaches for improving cloud resource management <a href="#r2">[2]</a>. These approaches use workload information and patterns to make more informed resource allocation decisions.</p>
+<p>For example, a machine-learning model could analyze:</p>
+<ul>
+  <li>CPU and GPU utilization.</li>
+  <li>Memory consumption.</li>
+  <li>Application runtime.</li>
+  <li>Allocated cloud resources.</li>
+  <li>Cloud billing information.</li>
+</ul>
+<p>Using this information, the model could identify resources that are consistently underused and recommend adjustments.</p>
+<figure class="narrow">
+  <svg viewBox="0 0 400 368" role="img" aria-label="Flow: collect usage data, find underused resources, recommend a change, check the result."><rect width="400" height="368" fill="#fff"/><rect x="50" y="16" width="300" height="60" rx="8" fill="#eaf4ee" stroke="#1f6b4a" stroke-width="2"/><text x="200" y="42" font-size="17" text-anchor="middle" font-weight="700">Collect data</text><text x="200" y="63" font-size="14" text-anchor="middle">usage, memory, runtime, billing</text><path d="M200 79V100M193 93L200 101L207 93" stroke="#1f6b4a" stroke-width="2" fill="none"/><rect x="50" y="104" width="300" height="60" rx="8" fill="#eaf4ee" stroke="#1f6b4a" stroke-width="2"/><text x="200" y="130" font-size="17" text-anchor="middle" font-weight="700">Find patterns</text><text x="200" y="151" font-size="14" text-anchor="middle">what stays underused?</text><path d="M200 167V188M193 181L200 189L207 181" stroke="#1f6b4a" stroke-width="2" fill="none"/><rect x="50" y="192" width="300" height="60" rx="8" fill="#eaf4ee" stroke="#1f6b4a" stroke-width="2"/><text x="200" y="218" font-size="17" text-anchor="middle" font-weight="700">Recommend a change</text><text x="200" y="239" font-size="14" text-anchor="middle">right-size the resources</text><path d="M200 255V276M193 269L200 277L207 269" stroke="#1f6b4a" stroke-width="2" fill="none"/><rect x="50" y="280" width="300" height="60" rx="8" fill="#eaf4ee" stroke="#1f6b4a" stroke-width="2"/><text x="200" y="306" font-size="17" text-anchor="middle" font-weight="700">Check the result</text><text x="200" y="327" font-size="14" text-anchor="middle">cost, energy, performance</text></svg>
+  <figcaption>Figure 3. How machine learning could guide resource allocation.</figcaption>
+</figure>
+
+<p>Instead of keeping the same resources allocated all the time, organizations could make allocation decisions based on actual workload requirements.</p>
+<p>However, there is an important question: If machine learning recommends using fewer resources, does that automatically mean the application becomes more energy efficient?</p>
+<p>Not necessarily.</p>
+
+<h2 id="s4">4. The Energy Problem: Less Computing Does Not Always Mean Less Energy</h2>
+<p>Reducing cloud resources sounds like a simple way to save energy. However, the relationship between computing resources and energy consumption is more complicated.</p>
+<p>Panwar et al. review machine-learning methods for saving energy in cloud data centers and report that results vary widely across settings. They also caution that machine learning is not a standalone solution <a href="#r3">[3]</a>.</p>
+<p>For example, two AI workloads may use similar amounts of computing resources but consume different amounts of energy because of differences in hardware, workload characteristics, or execution time.</p>
+<figure class="narrow">
+  <svg viewBox="0 0 400 215" role="img" aria-label="Hypothetical bar chart: 300 watts for 2 hours uses 600 watt-hours, while 200 watts for 4 hours uses 800 watt-hours."><rect width="400" height="215" fill="#fff"/><text x="200" y="28" font-size="18" text-anchor="middle" font-weight="700">Energy = power × time</text><text x="20" y="69" font-size="15" text-anchor="start">Workload X: 300 W for 2 hours</text><rect x="20" y="79" width="216" height="30" fill="#1f6b4a"/><text x="244.0" y="100" font-size="15" text-anchor="start" font-weight="700">600 Wh</text><text x="20" y="149" font-size="15" text-anchor="start">Workload Y: 200 W for 4 hours</text><rect x="20" y="159" width="288" height="30" fill="#c9803a"/><text x="316.0" y="180" font-size="15" text-anchor="start" font-weight="700">800 Wh</text></svg>
+  <figcaption>Figure 4. Lower power can still mean more energy if the job runs longer. Hypothetical numbers.</figcaption>
+</figure>
+
+<p>This means that reducing the number of allocated resources alone may not provide a complete picture of energy efficiency.</p>
+<p>Researchers also need to consider how long a workload runs and what type of hardware it uses.</p>
+<p>For this reason, energy consumption should be evaluated alongside resource utilization rather than assuming that better resource utilization always produces the expected energy savings.</p>
+
+<h2 id="s5">5. The Trade-Off: Saving Money Without Affecting Performance</h2>
+<p>Imagine reducing the resources allocated to an AI application to save money.</p>
+<p>Initially, everything may look good. Cloud expenses decrease, and fewer resources are being used. But what happens if the application becomes slower or takes longer to process requests?</p>
+<p>This creates a trade-off between cost, energy consumption, and application performance.</p>
+<p>There are three possible situations:</p>
+<ul>
+  <li><strong>Under-provisioning:</strong> Too few resources are allocated. Costs and energy usage may decrease, but application performance can suffer.</li>
+  <li><strong>Over-provisioning:</strong> More resources are allocated than necessary. Application performance may be acceptable, but unnecessary costs and energy consumption increase.</li>
+  <li><strong>Balanced allocation:</strong> Resources are allocated according to actual workload requirements. The application maintains acceptable performance without unnecessary resource usage.</li>
+</ul>
+<figure class="narrow">
+  <svg viewBox="0 0 400 292" role="img" aria-label="Three situations: under-provisioned, balanced, and over-provisioned."><rect width="400" height="292" fill="#fff"/><rect x="30" y="16" width="340" height="76" rx="8" fill="#f6dfc4" stroke="#1f6b4a" stroke-width="2"/><text x="200" y="41" font-size="18" text-anchor="middle" font-weight="700">Under-provisioned</text><text x="200" y="63" font-size="15" text-anchor="middle">Lower cost</text><text x="200" y="82" font-size="15" text-anchor="middle">Performance may suffer</text><rect x="30" y="108" width="340" height="76" rx="8" fill="#eaf4ee" stroke="#1f6b4a" stroke-width="2"/><text x="200" y="133" font-size="18" text-anchor="middle" font-weight="700">Balanced</text><text x="200" y="155" font-size="15" text-anchor="middle">No unneeded resources</text><text x="200" y="174" font-size="15" text-anchor="middle">Acceptable performance</text><rect x="30" y="200" width="340" height="76" rx="8" fill="#f6dfc4" stroke="#1f6b4a" stroke-width="2"/><text x="200" y="225" font-size="18" text-anchor="middle" font-weight="700">Over-provisioned</text><text x="200" y="247" font-size="15" text-anchor="middle">Higher cost and energy</text><text x="200" y="266" font-size="15" text-anchor="middle">Performance may be fine</text></svg>
+  <figcaption>Figure 5. The three allocation situations, from too few resources to too many.</figcaption>
+</figure>
+
+<p>The goal is to find this balance.</p>
+<p>An optimization method should not be considered successful just because it reduces cloud expenses. It should also maintain acceptable application performance and demonstrate an improvement in estimated energy consumption.</p>
+
+<h2 id="s6">6. What Does Existing Research Tell Us?</h2>
+<p>Alam et al. provide a broader understanding of this problem through their systematic review of AI-driven resource allocation in cloud computing <a href="#r4">[4]</a>.</p>
+<p>Their research examines different aspects of cloud resource management, including resource utilization, cost, latency, energy efficiency, and sustainability.</p>
+<p>One important issue highlighted in this research is that different optimization approaches are not always evaluated using consistent methods.</p>
+<p>For example, one approach might reduce cloud costs but increase application latency. Another might improve application performance but consume more energy.</p>
+<p>This makes it difficult to determine which optimization method is actually better.</p>
+<p>The research suggests that evaluating cloud optimization requires looking at multiple factors rather than focusing on only one outcome.</p>
+<figure class="narrow">
+  <svg viewBox="0 0 400 200" role="img" aria-label="Bar chart from Alam et al.: 70 percent of evaluations relied on simulation and 6.3 percent of studies addressed carbon awareness."><rect width="400" height="200" fill="#fff"/><text x="20" y="34" font-size="16" text-anchor="start" font-weight="700">Evaluations relying on simulation</text><rect x="20" y="46" width="300" height="28" fill="#eaf4ee"/><rect x="20" y="46" width="210" height="28" fill="#1f6b4a"/><text x="330" y="66" font-size="16" text-anchor="start" font-weight="700">70%</text><text x="20" y="124" font-size="16" text-anchor="start" font-weight="700">Studies addressing carbon awareness</text><rect x="20" y="136" width="300" height="28" fill="#eaf4ee"/><rect x="20" y="136" width="19" height="28" fill="#1f6b4a"/><text x="330" y="156" font-size="16" text-anchor="start" font-weight="700">6.3%</text><text x="20" y="184" font-size="14" text-anchor="start">Only 4 studies in the review</text></svg>
+  <figcaption>Figure 6. Research gaps reported in the systematic review by Alam et al. <a href="#r4">[4]</a>.</figcaption>
+</figure>
+
+<p>This is particularly important for AI workloads because they can require significantly more computing resources than many traditional applications.</p>
+
+<h2 id="s7">7. What If We Evaluated Cost, Energy, and Performance Together?</h2>
+<p>After reviewing these studies, I became interested in bringing these different aspects together.</p>
+<p>Instead of asking only whether machine learning can reduce cloud resource usage, I want to explore whether those improvements can also reduce cloud costs and estimated energy consumption without significantly affecting application performance.</p>
+<p>For my proposed research, I plan to use AWS cloud resource information such as CPU and GPU utilization, runtime, allocated resources, and billing data.</p>
+<p>A machine-learning model will analyze this information to identify potentially inefficient resource allocation and recommend right-sizing.</p>
+
+<figure>
+  <svg viewBox="0 0 640 330" role="img" aria-label="Proposed approach: AWS usage and billing data goes into a machine learning model, which produces a right-sizing recommendation. The recommendation is evaluated on cost, estimated energy and performance.">
+    <rect width="640" height="330" fill="#fff"/>
+    <g fill="#eaf4ee" stroke="#1f6b4a" stroke-width="2">
+      <rect x="20" y="35" width="170" height="80" rx="8"/>
+      <rect x="235" y="35" width="170" height="80" rx="8"/>
+      <rect x="450" y="35" width="170" height="80" rx="8"/>
+      <rect x="20" y="215" width="170" height="80" rx="8"/>
+      <rect x="235" y="215" width="170" height="80" rx="8"/>
+      <rect x="450" y="215" width="170" height="80" rx="8"/>
+    </g>
+    <g font-size="18" text-anchor="middle">
+      <text x="105" y="70">AWS usage and</text><text x="105" y="92">billing data</text>
+      <text x="320" y="70">Machine-learning</text><text x="320" y="92">model</text>
+      <text x="535" y="70">Right-sizing</text><text x="535" y="92">advice</text>
+      <text x="320" y="170" font-weight="700">Then check all three</text>
+      <text x="105" y="261" font-weight="700">Cost</text>
+      <text x="320" y="261" font-weight="700">Estimated energy</text>
+      <text x="535" y="261" font-weight="700">Performance</text>
+    </g>
+    <g stroke="#1f6b4a" stroke-width="2" fill="none">
+      <path d="M192 75H231M223 69L232 75L223 81M407 75H446M438 69L447 75L438 81"/>
+      <path d="M535 117V138H320V146M320 180V195M105 211V195H535V211M320 195V211"/>
+    </g>
+  </svg>
+  <figcaption>Figure 7. The proposed research approach, from cloud data to a three-part evaluation.</figcaption>
+</figure>
+
+<p>The recommendations will then be evaluated using three important outcomes:</p>
+<ul>
+  <li><strong>Cost:</strong> Does the recommended allocation reduce cloud expenses?</li>
+  <li><strong>Estimated energy:</strong> Does it reduce the estimated energy required to run the workload?</li>
+  <li><strong>Performance:</strong> Can the application maintain acceptable performance after resource adjustments?</li>
+</ul>
+<p>One challenge is that detailed electricity consumption data for individual cloud workloads is not always publicly available. Therefore, my proposed approach will estimate energy consumption using available information, such as hardware power estimates and workload runtime, rather than treating it as directly measured electricity usage.</p>
+<p>This will help evaluate whether resource optimization provides benefits beyond cost savings.</p>
+
+<h2 id="s8">8. The Bigger Question: Is Cheaper Cloud Computing Also Greener?</h2>
+<p>Cloud resource optimization is not just about reducing monthly bills. As organizations continue using AI applications, managing computing resources efficiently becomes increasingly important.</p>
+<p>Machine learning provides an opportunity to identify inefficient resource allocation and make cloud environments more responsive to workload requirements.</p>
+<p>However, reducing resource usage does not automatically guarantee lower energy consumption or acceptable application performance.</p>
+<p>The important challenge is finding a balance between all three.</p>
+<p>For my research, I want to investigate whether machine-learning-based cloud resource optimization can help organizations reduce unnecessary resource allocation while controlling costs, estimating energy savings, and maintaining application performance.</p>
+<p>Ultimately, the goal is not simply to make cloud computing cheaper. It is to make the resources we use more efficient.</p>
+
+<h2>References and Further Reading</h2>
+<ul class="refs">
+  <li id="r1">[1] M. Taft, “How Much Energy Does AI Use? The People Who Know Aren’t Saying,” <em>WIRED</em>, June 19, 2025. <a href="https://www.wired.com/story/ai-carbon-emissions-energy-unknown-mystery-research/">Read the article</a></li>
+  <li id="r2">[2] Varun N R, Shashank D P, T. S. Agarwal, Varun H M, and Shashank D, “Optimizing Cloud Resource Allocation with AI and Machine Learning,” in <em>Proc. 2025 International Conference on Computing Technologies (ICOCT)</em>, Bengaluru, India, 2025.</li>
+  <li id="r3">[3] S. S. Panwar, M. M. S. Rauthan, V. Barthwal, N. Mehra, and A. Semwal, “Machine learning approaches for efficient energy utilization in cloud data centers,” <em>Procedia Computer Science</em>, pp. 1782–1792, 2024. <a href="https://doi.org/10.1016/j.procs.2024.04.169">https://doi.org/10.1016/j.procs.2024.04.169</a></li>
+  <li id="r4">[4] S. Alam et al., “AI-driven resource allocation in cloud computing: a systematic review revealing critical sustainability and evaluation gaps,” <em>Computing</em>, vol. 108, no. 5, art. 67, 2026. <a href="https://doi.org/10.1007/s00607-026-01655-8">https://doi.org/10.1007/s00607-026-01655-8</a></li>
+</ul>
+
+</div>
+</main>
+<footer><div class="wrap"><a href="#top">Back to top</a></div></footer>
+</body>
+</html>
